@@ -1,10 +1,36 @@
-import { Text, View } from "react-native";
-import "../global.css";
+import { View, Text, FlatList } from "react-native";
 
-export default function Index() {
+import ProgramCard from "@/components/ProgramsCard";
+import { universities } from "../data/universities";
+
+import { router } from "expo-router";
+
+export default function Home() {
   return (
-    <View className="flex-1 items-center justify-center bg-green-500">
-      <Text className="text-white text-4xl">Hello NativeWind!</Text>
+    <View className="flex-1 bg-gray-100 p-5">
+      <Text
+        className="text-3xlfont-bold mb-6"
+      >
+        Study Abroad Explorer
+      </Text>
+
+      <FlatList
+        data={universities}
+        keyExtractor={(item) => item.id.toString()}
+        renderItem={({ item }) => (
+          <ProgramCard
+            item={item}
+            onPress={() =>
+              router.push({
+                pathname: "/details/[id]",
+                params: {
+                  id: item.id.toString(),
+                },
+              })
+            }
+          />
+        )}
+      />
     </View>
   );
 }
