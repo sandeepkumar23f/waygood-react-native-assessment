@@ -1,5 +1,4 @@
 import "../global.css";
-
 import { Stack } from "expo-router";
 
 export default function RootLayout() {
@@ -7,16 +6,11 @@ export default function RootLayout() {
     <Stack>
       <Stack.Screen
         name="index"
-        options={{
-          title: "Study Abroad Explorer",
-        }}
+        options={{ title: "Study Abroad Explorer" }}
       />
-
       <Stack.Screen
         name="details/[id]"
-        options={{
-          title: "University Details",
-        }}
+        options={{ title: "University Details" }}
       />
     </Stack>
   );

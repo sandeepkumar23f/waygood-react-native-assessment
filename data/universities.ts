@@ -30,7 +30,7 @@ description:
 "Popular destination for international students.",
 
 image:
-"https://images.unsplash.com/photo-1523050854058-8df90110c9f1"
+"https://tse4.mm.bing.net/th/id/OIP.UDJI4ktQCXVDClwcnbZrVAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
 
 }
 
